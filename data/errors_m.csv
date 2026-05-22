@@ -1,0 +1,4 @@
+error_code,error_title,slug,category,status,priority,severity,keywords
+Module not found,module-not-found,module-not-found,dependency-errors,pending,1,warning,"module not found, cannot find module, missing dependency, npm error"
+Version conflict,version-conflict,version-conflict,dependency-errors,pending,1,warning,"version conflict, incompatible version, dependency conflict, peer dependency"
+Peer dependency missing,peer-dependency-missing,peer-dependency-missing,dependency-errors,pending,1,warning,"peer dependency, missing peer, dependency error, npm warning"

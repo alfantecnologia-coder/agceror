@@ -1,0 +1,138 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+
+const title = "AGC - Advanced Guide Center";
+const description = "Fix common errors in React, Next.js, Vue, Angular, Astro and more. Step-by-step framework solutions for developers.";
+
+const categories = [
+  { id: 'react-errors', name: 'React Errors', icon: '⚛️' },
+  { id: 'nextjs-errors', name: 'Next.js Errors', icon: '▲' },
+  { id: 'vue-errors', name: 'Vue Errors', icon: '�' },
+  { id: 'angular-errors', name: 'Angular Errors', icon: '🅰️' },
+  { id: 'astro-errors', name: 'Astro Errors', icon: '🚀' },
+  { id: 'build-errors', name: 'Build Errors', icon: '🔨' },
+  { id: 'deployment-errors', name: 'Deployment Errors', icon: '☁️' },
+  { id: 'typescript-errors', name: 'TypeScript Errors', icon: '�' },
+];
+
+// Get actual published error guides
+const allErrors = await getCollection('errors');
+const latestErrors = allErrors.slice(0, 6);
+const totalCount = allErrors.length;
+
+// Group errors by first letter for alphabetical browse
+const errorsByLetter: Record<string, typeof allErrors> = {};
+allErrors.forEach(error => {
+  const firstChar = error.data.error_code.charAt(0).toUpperCase();
+  if (!errorsByLetter[firstChar]) errorsByLetter[firstChar] = [];
+  errorsByLetter[firstChar].push(error);
+});
+---
+
+<Layout title={title} description={description}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "AGC - Advanced Guide Center",
+      "url": "https://agc-framework.com",
+      "description": description,
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://agc-framework.com/search?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    })} />
+  </Fragment>
+  <section class="mb-16">
+    <h1 class="text-5xl font-bold mb-4 text-white">Fix Framework Errors Fast</h1>
+    <p class="text-xl text-slate-300 mb-8">
+      Comprehensive error guides for React, Next.js, Vue, Angular, Astro and more. Step-by-step solutions for web developers.
+    </p>
+    <div class="flex gap-4">
+      <a href="/search" class="px-6 py-3 bg-accent text-slate-950 font-semibold rounded hover:bg-blue-400 transition">
+        Search Errors
+      </a>
+      {totalCount > 0 && (
+        <span class="px-4 py-3 text-slate-400 text-sm self-center">
+          {totalCount} errors documented
+        </span>
+      )}
+    </div>
+  </section>
+
+  {latestErrors.length > 0 && (
+    <section class="mb-16">
+      <h2 class="text-2xl font-bold mb-8">Latest Fixes</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {latestErrors.map(error => (
+          <a href={`/errors/${error.id}`} class="p-4 bg-slate-900 border border-slate-800 rounded hover:border-accent transition">
+            <div class="flex items-center gap-2 mb-2">
+              <span class={`text-sm font-bold px-2 py-1 rounded ${
+                error.data.severity === 'critical' ? 'bg-red-900 text-red-100' : 
+                error.data.severity === 'warning' ? 'bg-yellow-900 text-yellow-100' : 
+                'bg-blue-900 text-blue-100'
+              }`}>
+                {error.data.error_code}
+              </span>
+            </div>
+            <h3 class="font-semibold text-accent">{error.data.title}</h3>
+            <p class="text-sm text-slate-400 mt-1">{error.data.description}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <section class="mb-16">
+    <h2 class="text-2xl font-bold mb-8">Error Categories</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      {categories.map(category => (
+        <a href={`/categories/${category.id}`} class="p-6 bg-slate-900 border border-slate-800 rounded hover:border-accent transition block">
+          <div class="text-3xl mb-2">{category.icon}</div>
+          <h3 class="font-semibold text-lg">{category.name}</h3>
+          <p class="text-sm text-slate-400 mt-2">
+            {allErrors.filter(e => e.data.category === category.id).length} errors
+          </p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  {totalCount > 0 && (
+    <section>
+      <h2 class="text-2xl font-bold mb-8">Browse by Error Code</h2>
+      <div class="flex flex-wrap gap-2 mb-8">
+        {Array.from('0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ').map(char => {
+          const count = errorsByLetter[char]?.length || 0;
+          return count > 0 ? (
+            <a href={`#char-${char}`} class="px-3 py-2 bg-slate-900 border border-slate-800 rounded text-sm font-medium text-accent hover:border-accent transition">
+              {char} <span class="text-slate-500 text-xs">({count})</span>
+            </a>
+          ) : (
+            <span class="px-3 py-2 bg-slate-900/50 border border-slate-800/50 rounded text-sm font-medium text-slate-600">
+              {char}
+            </span>
+          );
+        })}
+      </div>
+
+      {Object.entries(errorsByLetter).sort(([a], [b]) => a.localeCompare(b)).map(([char, errors]) => (
+        <div id={`char-${char}`} class="mb-8">
+          <h3 class="text-lg font-bold text-accent mb-3 border-b border-slate-800 pb-2">{char}</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+            {errors.map(error => (
+              <a href={`/errors/${error.id}`} class="px-3 py-2 text-slate-300 hover:text-accent transition text-sm">
+                {error.data.error_code}: {error.data.error_title}
+              </a>
+            ))}
+          </div>
+        </div>
+      ))}
+    </section>
+  )}
+</Layout>

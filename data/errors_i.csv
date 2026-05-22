@@ -1,0 +1,11 @@
+error_code,error_title,slug,category,status,priority,severity,keywords
+Plugin error,vite-plugin-error,vite-plugin-error,build-errors,pending,1,warning,"vite plugin, plugin error, plugin config, vite plugins, plugin hook"
+Build error,vite-build-error,vite-build-error,build-errors,pending,1,critical,"vite build, build failed, production build, vite build error, build output"
+Dev server error,vite-dev-server-error,vite-dev-server-error,build-errors,pending,1,warning,"vite dev server, dev server error, vite serve, localhost error, dev mode"
+HMR error,vite-hmr-error,vite-hmr-error,build-errors,pending,1,warning,"HMR, hot module replacement, vite HMR, hot reload, module update"
+Import error,vite-import-error,vite-import-error,build-errors,pending,1,critical,"import error, module import, ESM import, dynamic import, import statement"
+Optimization error,vite-optimization-error,vite-optimization-error,build-errors,pending,1,warning,"vite optimization, build optimization, chunk optimization, rollup options, optimization config"
+SSR error,vite-ssr-error,vite-ssr-error,build-errors,pending,1,critical,"vite SSR, server side rendering, SSR build, SSR error, server entry"
+Asset handling error,vite-asset-error,vite-asset-handling-error,build-errors,pending,1,warning,"asset handling, static assets, public directory, asset import, asset error"
+Environment variable error,vite-env-error,vite-env-variable-error,build-errors,pending,1,warning,"environment variables, .env file, VITE_ prefix, env config, import.meta.env"
+Dependency pre-bundling error,vite-prebundle-error,vite-dependency-prebundle-error,build-errors,pending,1,warning,"dependency pre-bundling, esbuild, optimizeDeps, pre-bundle error, dependency optimization"

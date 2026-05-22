@@ -1,0 +1,4 @@
+error_code,error_title,slug,category,status,priority,severity,keywords
+Memory leak,memory-leak,memory-leak,performance-errors,pending,1,warning,"memory leak, increasing memory, memory growth, heap leak, garbage collection"
+High CPU usage,high-cpu-usage,high-cpu-usage,performance-errors,pending,1,warning,"CPU spike, high CPU, CPU 100%, resource exhaustion, slow performance"
+Request timeout,request-timeout,request-timeout,performance-errors,pending,1,critical,"timeout, slow request, timeout exceeded, request too slow, hanging"

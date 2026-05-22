@@ -1,0 +1,11 @@
+error_code,error_title,slug,category,status,priority,severity,keywords
+Reactivity lost,vue-reactivity-lost,vue-reactivity-lost,vue-errors,pending,1,warning,"vue reactivity, reactive lost, ref error, reactive error, reactivity system"
+Composition API error,composition-api-error,vue-composition-api-error,vue-errors,pending,1,warning,"composition API, setup error, script setup, composables, vue 3"
+Props validation failed,props-validation-failed,vue-props-validation-failed,vue-errors,pending,1,warning,"props validation, prop types, invalid props, props error, component props"
+Emit event error,emit-event-error,vue-emit-event-error,vue-errors,pending,1,warning,"emit error, custom events, event emitter, parent child communication, defineEmits"
+Computed property error,computed-error,vue-computed-error,vue-errors,pending,1,warning,"computed property, computed error, reactive computed, computed ref, getter error"
+Watch error,watch-error,vue-watch-error,vue-errors,pending,1,warning,"watch error, watcher, watchEffect, reactive watch, side effects"
+Lifecycle hook error,lifecycle-hook-error,vue-lifecycle-hook-error,vue-errors,pending,1,warning,"lifecycle hooks, onMounted, onUnmounted, lifecycle error, hook timing"
+Template compilation error,template-compilation-error,vue-template-compilation-error,vue-errors,pending,1,critical,"template error, compilation error, template syntax, directive error, v-bind error"
+Router navigation error,router-navigation-error,vue-router-navigation-error,vue-errors,pending,1,warning,"vue router, navigation error, route guard, router push, navigation guard"
+Pinia store error,pinia-store-error,vue-pinia-store-error,vue-errors,pending,1,warning,"pinia, store error, state management, store setup, actions error"

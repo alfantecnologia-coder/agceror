@@ -1,0 +1,11 @@
+error_code,error_title,slug,category,status,priority,severity,keywords
+NullInjectorError,nullinjectorerror,angular-nullinjectorerror,angular-errors,pending,1,critical,"NullInjectorError, dependency injection, DI error, provider missing, injection token"
+Cannot find module,angular-module-not-found,angular-module-not-found,angular-errors,pending,1,critical,"module not found, import error, angular module, module declaration, NgModule"
+ExpressionChangedAfterItHasBeenCheckedError,expression-changed-error,angular-expression-changed-error,angular-errors,pending,1,warning,"expression changed, change detection, ExpressionChangedAfterItHasBeenCheckedError, CD error"
+Router navigation failed,angular-router-error,angular-router-navigation-error,angular-errors,pending,1,warning,"angular router, navigation error, route guard, canActivate, routing error"
+FormControl error,formcontrol-error,angular-formcontrol-error,angular-errors,pending,1,warning,"FormControl, reactive forms, form validation, form error, validators"
+HttpClient error,httpclient-error,angular-httpclient-error,angular-errors,pending,1,warning,"HttpClient, HTTP error, API request, interceptor error, HTTP request"
+RxJS subscription error,rxjs-subscription-error,angular-rxjs-subscription-error,angular-errors,pending,1,warning,"RxJS, observable error, subscription error, pipe error, operator error"
+Component not found,component-not-found,angular-component-not-found,angular-errors,pending,1,critical,"component not found, selector error, component declaration, module imports"
+Service injection error,service-injection-error,angular-service-injection-error,angular-errors,pending,1,critical,"service injection, providedIn error, service provider, injectable error"
+Zone.js error,zonejs-error,angular-zonejs-error,angular-errors,pending,1,warning,"Zone.js, zone error, async error, change detection zone, NgZone"

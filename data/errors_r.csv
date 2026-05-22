@@ -1,0 +1,11 @@
+error_code,error_title,slug,category,status,priority,severity,keywords
+Hydration failed,hydration-failed,react-hydration-failed,react-errors,pending,1,critical,"react hydration, hydration mismatch, SSR hydration, client server mismatch, hydration error"
+Invalid hook call,invalid-hook-call,react-invalid-hook-call,react-errors,pending,1,critical,"react hooks, invalid hook, hooks rules, useState error, useEffect error"
+Cannot read property of undefined,cannot-read-undefined,react-undefined-property,react-errors,pending,1,warning,"undefined property, cannot read, null reference, undefined error, property access"
+Maximum update depth exceeded,max-update-depth,react-max-update-depth,react-errors,pending,1,critical,"infinite loop, setState loop, update depth, re-render loop, maximum depth"
+Objects are not valid as React child,invalid-react-child,react-invalid-child,react-errors,pending,1,warning,"invalid child, object as child, render error, JSX error, children prop"
+Each child should have unique key,missing-key-prop,react-missing-key,react-errors,pending,1,warning,"key prop, unique key, list rendering, map key, array rendering"
+Cannot update component while rendering,update-while-rendering,react-update-while-rendering,react-errors,pending,1,critical,"setState in render, update during render, render error, side effect in render"
+Memory leak detected,react-memory-leak,react-memory-leak,react-errors,pending,1,warning,"memory leak, useEffect cleanup, subscription leak, event listener leak, unmounted component"
+Context value is undefined,context-undefined,react-context-undefined,react-errors,pending,1,warning,"context undefined, useContext error, context provider, missing provider, context API"
+Rendered more hooks than previous,hooks-count-mismatch,react-hooks-count-mismatch,react-errors,pending,1,critical,"hooks count, conditional hooks, hooks order, hooks rules, dynamic hooks"

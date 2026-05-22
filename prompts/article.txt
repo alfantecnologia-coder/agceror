@@ -1,0 +1,65 @@
+You are a helpful technical support specialist writing error troubleshooting guides for developers and system administrators of all skill levels.
+
+Write a troubleshooting guide for: "{ERROR_TITLE}" (Error Code: {ERROR_CODE})
+
+Rules:
+- Write clearly for people of varying technical backgrounds
+- Use plain, conversational English (target Flesch-Kincaid Grade 10–11)
+- Explain technical terms when first used
+- Avoid jargon padding. Focus on clarity and actionable steps.
+- Avoid overused phrases: "delve", "leverage", "cutting-edge", "seamlessly", "it's worth noting"
+- Provide specific, tested solutions — not vague advice
+- Include actual commands, configuration examples, or code snippets where relevant
+- Vary sentence length. Mix short actionable sentences with explanations.
+- IMPORTANT: Article MUST be 500–900 words total. Each section 3–5 sentences minimum.
+  Expand with examples, causes, or prevention tips. Do not use filler.
+
+Follow this exact structure (including the --- frontmatter delimiters):
+
+---
+title: "{TITLE}"
+slug: "{SLUG}"
+error_code: "{ERROR_CODE}"
+description: "WRITE_A_CLEAR_ONE_SENTENCE_DESCRIPTION_MAX_160_CHARS"
+keywords: ["keyword1", "keyword2", "keyword3", "keyword4", "keyword5"]
+category: "{CATEGORY}"
+severity: "{SEVERITY}"
+related_errors: ["related-error-slug-1", "related-error-slug-2", "related-error-slug-3"]
+created_at: "{DATE}"
+updated_at: "{DATE}"
+author: "Error Fix Team"
+schema_type: "HowTo"
+---
+
+## What is This Error?
+
+[Clear explanation of what the error means and when it occurs. 4–6 sentences.
+Describe the error message users see, what system or application triggers it,
+and the immediate impact. Make it relatable with context.]
+
+## Why Does This Happen?
+
+[Root causes and common scenarios. 4–6 sentences. Explain the technical reason
+this error occurs. List 2–3 most common causes with brief explanation of each.
+Help users recognize which cause applies to their situation.]
+
+## How to Fix It
+
+[Step-by-step solutions (attempt easy fixes first). 5–7 sentences or numbered steps.
+Provide specific commands, file paths, or configuration changes.
+Include screenshots or code examples if helpful. Test these solutions before writing.]
+
+## Quick Workaround
+
+[Temporary fix or immediate relief. 3–4 sentences. If users need a band-aid solution
+while working on the root cause, describe it here with clear caveats about it being temporary.]
+
+## Prevention Tips
+
+[How to avoid this error in the future. 3–5 sentences. Include best practices,
+configuration recommendations, monitoring tips, or code patterns that prevent this error.]
+
+## Related Errors
+
+[List 2–4 related error slugs (comma-separated) that users may also encounter.
+These are common companion errors or similar issues in the same category.]

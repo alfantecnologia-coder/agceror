@@ -1,0 +1,7 @@
+error_code,error_title,slug,category,status,priority,severity,keywords
+ENOENT - No such file or directory,enoent-no-such-file,enoent-file-not-found,system-errors,pending,1,critical,"ENOENT, file not found, no such file, missing file, path not found"
+EACCES - Permission denied,eacces-permission-denied,eacces-permission-denied,system-errors,pending,1,critical,"EACCES, permission denied, access denied, file permissions, chmod"
+EADDRINUSE - Address already in use,eaddrinuse-port-in-use,eaddrinuse-port-in-use,network-errors,pending,1,warning,"EADDRINUSE, address in use, port already in use, port conflict"
+ECONNREFUSED - Connection refused,econnrefused-connection-refused,econnrefused-connection-refused,network-errors,pending,1,critical,"ECONNREFUSED, connection refused, server not running, unable to connect"
+ETIMEDOUT - Connection timed out,etimedout-timeout,etimedout-connection-timeout,network-errors,pending,1,warning,"ETIMEDOUT, timeout, connection timeout, slow network, unresponsive server"
+ENOMEM - Out of memory,enomem-out-of-memory,enomem-out-of-memory,performance-errors,pending,1,critical,"ENOMEM, out of memory, memory exhausted, OOM, insufficient memory"

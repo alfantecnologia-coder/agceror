@@ -1,0 +1,11 @@
+error_code,error_title,slug,category,status,priority,severity,keywords
+Module not found,webpack-module-not-found,webpack-module-not-found,build-errors,pending,1,critical,"webpack module not found, cannot resolve, module resolution, webpack error, missing module"
+Compilation failed,webpack-compilation-failed,webpack-compilation-failed,build-errors,pending,1,critical,"compilation failed, webpack build error, build failed, compilation error, webpack compile"
+Loader error,webpack-loader-error,webpack-loader-error,build-errors,pending,1,warning,"webpack loader, loader error, loader config, babel-loader, css-loader"
+Plugin error,webpack-plugin-error,webpack-plugin-error,build-errors,pending,1,warning,"webpack plugin, plugin error, plugin config, HtmlWebpackPlugin, MiniCssExtractPlugin"
+Bundle size exceeded,bundle-size-exceeded,webpack-bundle-size-exceeded,build-errors,pending,1,warning,"bundle size, asset size limit, bundle too large, performance budget, size exceeded"
+Circular dependency,webpack-circular-dependency,webpack-circular-dependency,build-errors,pending,1,warning,"circular dependency, dependency cycle, module cycle, circular import, webpack warning"
+Entry point error,webpack-entry-error,webpack-entry-point-error,build-errors,pending,1,critical,"entry point, webpack entry, entry config, entry file, entry error"
+Output configuration error,webpack-output-error,webpack-output-config-error,build-errors,pending,1,warning,"output config, output path, publicPath, webpack output, output error"
+DevServer error,webpack-devserver-error,webpack-devserver-error,build-errors,pending,1,warning,"webpack dev server, devServer config, HMR error, hot reload, dev server error"
+Optimization error,webpack-optimization-error,webpack-optimization-error,build-errors,pending,1,warning,"webpack optimization, minification error, tree shaking, code splitting, optimization config"

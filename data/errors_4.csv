@@ -1,0 +1,6 @@
+error_code,error_title,slug,category,status,priority,severity,keywords
+404 Not Found,404-not-found,http-404-not-found,api-errors,pending,1,warning,"404, not found, missing resource, HTTP 404, broken link"
+400 Bad Request,400-bad-request,http-400-bad-request,api-errors,pending,1,warning,"400, bad request, invalid request, HTTP 400, malformed request"
+401 Unauthorized,401-unauthorized,http-401-unauthorized,auth-errors,pending,1,critical,"401, unauthorized, authentication failed, login required, invalid token"
+403 Forbidden,403-forbidden,http-403-forbidden,auth-errors,pending,1,critical,"403, forbidden, access denied, permission denied, insufficient privileges"
+429 Too Many Requests,429-too-many-requests,http-429-rate-limit,api-errors,pending,1,warning,"429, rate limit, too many requests, quota exceeded, throttled"

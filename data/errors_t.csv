@@ -1,0 +1,11 @@
+error_code,error_title,slug,category,status,priority,severity,keywords
+Type error,type-error,typescript-type-error,typescript-errors,pending,1,warning,"type error, typescript type, type mismatch, type checking, type annotation"
+Cannot find name,cannot-find-name,typescript-cannot-find-name,typescript-errors,pending,1,warning,"cannot find name, undefined variable, name error, identifier error, declaration"
+Property does not exist,property-not-exist,typescript-property-not-exist,typescript-errors,pending,1,warning,"property does not exist, missing property, object property, type property, interface"
+Type is not assignable,type-not-assignable,typescript-type-not-assignable,typescript-errors,pending,1,warning,"not assignable, type incompatible, assignment error, type compatibility, type conversion"
+Module resolution error,module-resolution-error,typescript-module-resolution-error,typescript-errors,pending,1,critical,"module resolution, cannot find module, import error, module path, tsconfig paths"
+Generic type error,generic-type-error,typescript-generic-type-error,typescript-errors,pending,1,warning,"generic type, type parameter, generic constraint, type inference, generic error"
+Strict mode error,strict-mode-error,typescript-strict-mode-error,typescript-errors,pending,1,warning,"strict mode, strictNullChecks, strict type checking, compiler strict, tsconfig strict"
+Index signature error,index-signature-error,typescript-index-signature-error,typescript-errors,pending,1,warning,"index signature, dynamic property, object indexing, computed property, key type"
+Enum error,enum-error,typescript-enum-error,typescript-errors,pending,1,warning,"enum error, enum member, enum type, const enum, enum declaration"
+Decorator error,decorator-error,typescript-decorator-error,typescript-errors,pending,1,warning,"decorator error, experimental decorators, decorator metadata, class decorator, method decorator"

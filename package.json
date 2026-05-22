@@ -1,0 +1,38 @@
+{
+  "name": "agc-framework-guide",
+  "version": "1.0.0",
+  "description": "AGC - Advanced Guide Center for Web Framework Troubleshooting",
+  "main": "index.js",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "generate": "python scripts/generate.py",
+    "generate:batch": "python scripts/generate.py --batch 20",
+    "generate:batch:10": "python scripts/generate.py --batch 10",
+    "generate:batch:30": "python scripts/generate.py --batch 30",
+    "generate:batch:50": "python scripts/generate.py --batch 50",
+    "generate:priority1": "python scripts/generate.py --batch 20 --priority 1",
+    "generate:priority1:50": "python scripts/generate.py --batch 50 --priority 1",
+    "generate:random:10": "python scripts/generate.py --random 10",
+    "generate:random:30": "python scripts/generate.py --random 30",
+    "generate:random:50": "python scripts/generate.py --random 50",
+    "generate:single": "python scripts/generate.py --term",
+    "generate:dry-run": "python scripts/generate.py --dry-run"
+  },
+  "keywords": [
+    "framework errors",
+    "web development troubleshooting",
+    "error solutions",
+    "debugging guide"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.2",
+    "@astrojs/tailwind": "^5.0.0",
+    "astro": "^5.18.1",
+    "tailwindcss": "^3.4.19"
+  }
+}

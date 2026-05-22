@@ -1,0 +1,68 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = "About AGC - Advanced Guide Center";
+const description = "Learn about our mission to help developers fix framework errors quickly.";
+---
+
+<Layout title={title} description={description}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "AGC - Advanced Guide Center",
+      "url": "https://agc-framework.com",
+      "description": "Fix common errors in React, Next.js, Vue, Angular, Astro and more. Step-by-step solutions for web developers.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "hello@error-fix.example.com",
+        "contactType": "customer support"
+      }
+    })} />
+  </Fragment>
+  <article class="max-w-2xl">
+    <h1 class="text-4xl font-bold mb-8">About AGC - Advanced Guide Center</h1>
+
+    <section class="mb-8">
+      <h2 class="text-2xl font-bold mb-4">Our Mission</h2>
+      <p class="text-lg text-slate-300 mb-4">
+        AGC exists to help web developers quickly diagnose and solve common errors in popular frameworks like React, Next.js, Vue, Angular, and Astro.
+      </p>
+      <p class="text-slate-300 mb-4">
+        We believe framework troubleshooting shouldn't require endless Stack Overflow searches. Every error, every problem, 
+        every solution can be found here with clear, framework-specific steps.
+      </p>
+    </section>
+
+    <section class="mb-8">
+      <h2 class="text-2xl font-bold mb-4">How We Write</h2>
+      <ul class="text-slate-300 space-y-3">
+        <li>✓ Clear explanation of what the error means</li>
+        <li>✓ Root cause analysis for why it happens</li>
+        <li>✓ Step-by-step fix instructions</li>
+        <li>✓ Quick workarounds for immediate relief</li>
+        <li>✓ Prevention tips for the future</li>
+      </ul>
+    </section>
+
+    <section class="mb-8">
+      <h2 class="text-2xl font-bold mb-4">Who We Are</h2>
+      <p class="text-slate-300 mb-4">
+        AGC is maintained by experienced web developers who work with these frameworks daily. All articles are reviewed for clarity and accuracy before publishing.
+      </p>
+      <p class="text-slate-300">
+        Have feedback? Found an error? <a href="mailto:hello@agc-framework.com" class="text-accent hover:underline">Get in touch</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold mb-4">Privacy & Terms</h2>
+      <p class="text-slate-300 mb-2">
+        <a href="/privacy" class="text-accent hover:underline">Privacy Policy</a>
+      </p>
+      <p class="text-slate-300">
+        <a href="/terms" class="text-accent hover:underline">Terms of Service</a>
+      </p>
+    </section>
+  </article>
+</Layout>

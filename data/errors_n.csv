@@ -1,0 +1,11 @@
+error_code,error_title,slug,category,status,priority,severity,keywords
+Module not found,nextjs-module-not-found,nextjs-module-not-found,nextjs-errors,pending,1,critical,"module not found, cannot find module, import error, nextjs import, missing dependency"
+getStaticProps error,getstaticprops-error,nextjs-getstaticprops-error,nextjs-errors,pending,1,critical,"getStaticProps, SSG error, static generation, build error, data fetching"
+getServerSideProps error,getserversideprops-error,nextjs-getserversideprops-error,nextjs-errors,pending,1,critical,"getServerSideProps, SSR error, server side rendering, request error, server props"
+API route error,api-route-error,nextjs-api-route-error,nextjs-errors,pending,1,warning,"API routes, API error, route handler, serverless function, API endpoint"
+Image optimization failed,image-optimization-failed,nextjs-image-optimization-failed,nextjs-errors,pending,1,warning,"next/image, image optimization, image error, image loading, sharp error"
+Middleware error,middleware-error,nextjs-middleware-error,nextjs-errors,pending,1,warning,"middleware, edge runtime, middleware error, request interception, routing middleware"
+App router error,app-router-error,nextjs-app-router-error,nextjs-errors,pending,1,critical,"app router, app directory, routing error, layout error, server components"
+Dynamic route error,dynamic-route-error,nextjs-dynamic-route-error,nextjs-errors,pending,1,warning,"dynamic routes, [slug], route parameters, catch-all routes, optional catch-all"
+Build optimization failed,build-optimization-failed,nextjs-build-optimization-failed,nextjs-errors,pending,1,critical,"build error, optimization failed, production build, next build, bundle error"
+Hydration mismatch,nextjs-hydration-mismatch,nextjs-hydration-mismatch,nextjs-errors,pending,1,critical,"hydration error, SSR mismatch, client server mismatch, hydration failed, content mismatch"

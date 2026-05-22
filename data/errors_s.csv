@@ -1,0 +1,11 @@
+error_code,error_title,slug,category,status,priority,severity,keywords
+Content collection error,content-collection-error,astro-content-collection-error,astro-errors,pending,1,critical,"content collections, collection schema, frontmatter error, content config, zod schema"
+Component import error,astro-component-import-error,astro-component-import-error,astro-errors,pending,1,warning,"astro component, component import, .astro file, component error, import statement"
+SSR error,astro-ssr-error,astro-ssr-error,astro-errors,pending,1,critical,"SSR, server side rendering, astro SSR, output server, adapter error"
+Island hydration error,island-hydration-error,astro-island-hydration-error,astro-errors,pending,1,warning,"astro islands, partial hydration, client directive, hydration error, interactive component"
+Integration error,integration-error,astro-integration-error,astro-errors,pending,1,warning,"astro integration, integration config, plugin error, integration setup, adapter"
+Build error,astro-build-error,astro-build-error,astro-errors,pending,1,critical,"astro build, build failed, production build, static generation, build output"
+Markdown error,markdown-error,astro-markdown-error,astro-errors,pending,1,warning,"markdown, MDX, markdown parsing, frontmatter, markdown component"
+Routing error,astro-routing-error,astro-routing-error,astro-errors,pending,1,warning,"astro routing, file based routing, dynamic routes, [...slug], route params"
+Image optimization error,astro-image-error,astro-image-optimization-error,astro-errors,pending,1,warning,"astro image, image optimization, Image component, picture element, responsive images"
+Slot error,slot-error,astro-slot-error,astro-errors,pending,1,warning,"astro slots, named slots, slot content, component slots, children prop"

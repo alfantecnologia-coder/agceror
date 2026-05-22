@@ -1,0 +1,7 @@
+error_code,error_title,slug,category,status,priority,severity,keywords
+Connection timeout,connection-timeout,db-connection-timeout,database-errors,pending,1,critical,"timeout, connection timeout, database timeout, slow database, unresponsive DB"
+Connection refused,connection-refused,db-connection-refused,database-errors,pending,1,critical,"connection refused, cannot connect, database offline, port closed"
+Authentication failed,auth-failed,db-auth-failed,database-errors,pending,1,critical,"authentication failed, invalid credentials, wrong password, login error"
+Database locked,database-locked,db-locked,database-errors,pending,1,warning,"database locked, locked table, concurrent access, write conflict"
+Duplicate key error,duplicate-key,db-duplicate-key,database-errors,pending,1,warning,"duplicate key, constraint violation, unique constraint, primary key conflict"
+Deadlock detected,deadlock-detected,db-deadlock,database-errors,pending,1,critical,"deadlock, circular dependency, lock wait timeout, transaction conflict"
